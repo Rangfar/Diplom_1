@@ -25,7 +25,7 @@
 1. Клонируйте репозиторий: > `$ git clone https://github.com/Rangfar/Diplom_1`
 2. Установите зависимости: > `$ pip install -r requirements.txt`
 3. Запустите тесты: > `$ pytest tests.py`
-4. Откройте отчёт о тестовом покрытии: > `$ pytest --cov=burger --cov-report=html`
+4. Откройте отчёт о тестовом покрытии: > `$ pytest --cov=burger`
 
 ## Покрытие тестами
 | Тест | Что проверяет |
